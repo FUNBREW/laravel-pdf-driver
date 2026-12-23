@@ -1,0 +1,49 @@
+{
+    "name": "funbrew/laravel-pdf-driver",
+    "description": "PDFBrew driver for spatie/laravel-pdf. Create PDFs through an API, without Chrome or Node.js on your server.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://pdfbrew.dev",
+    "keywords": ["laravel", "pdf", "laravel-pdf", "html-to-pdf", "browsershot", "dompdf", "pdfbrew"],
+    "support": {
+        "source": "https://github.com/FUNBREW/laravel-pdf-driver",
+        "issues": "https://github.com/FUNBREW/laravel-pdf-driver/issues",
+        "docs": "https://pdfbrew.dev/docs"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "spatie/laravel-pdf": "^2.1"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.6|^10.0|^11.0",
+        "pestphp/pest": "^3.7|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Funbrew\\LaravelPdf\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Funbrew\\LaravelPdf\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Funbrew\\LaravelPdf\\PdfBrewServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
